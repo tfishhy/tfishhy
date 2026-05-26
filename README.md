@@ -1,5 +1,6 @@
 # HELLO! i'm lucas (｡◕‿‿◕｡)
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=firefoxbrowser&logoColor=white)](https://tfishhy.github.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/lucasbigas4/)
 [![GitHub](https://img.shields.io/badge/@tfishhy-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/tfishhy)
 [![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discordapp.com/users/226857432305893386)
