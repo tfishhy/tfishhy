@@ -1,18 +1,12 @@
 # HELLO! i'm lucas (｡◕‿‿◕｡)
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=firefoxbrowser&logoColor=white)](https://tfishhy.github.io)
+[![Portfolio](https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=firefoxbrowser&logoColor=white)](https://lucasbigas.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/lucasbigas4/)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:lucasbigas24@gmail.com)
-[![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discordapp.com/users/226857432305893386)
 
 **Software Engineer Intern at the Government of Ontario** and **Cybersecurity student at York University** in Toronto.
 
 I build full-stack and AI products: React/TypeScript frontends, Node.js, .NET and FastAPI backends, LLM pipelines, and computer vision. At work I ship features for Ontario's first AI-powered ID renewal service, which brings photo and signature renewal online for 10M+ Ontarians.
-
-- 🔭 Building **[Penumbra](https://github.com/tfishhy/Penumbra)**, real-time WebGPU lighting for the web
-- 🤖 Working AI-native every day with Claude Code, MCP and Cursor
-- 🎯 Looking for **software engineering internships and new grad roles**, especially at startups
-- 📫 Reach me at **lucasbigas24@gmail.com**
 
 i love building stuff & music! :D
 
@@ -22,26 +16,13 @@ i love building stuff & music! :D
 
 ## Featured Projects
 
-### 💡 [Penumbra](https://github.com/tfishhy/Penumbra) · [Live demo](https://tfishhy.github.io/Penumbra/)
-An open-source library that adds real-time lighting and soft shadows to any web page with one HTML attribute.
-- Renders 500 lit elements in **1.6 ms** of GPU time per frame with WGSL shaders and tile-based culling
-- **665+ automated tests**, including 265 Playwright pixel-comparison tests, with a CI-enforced bundle budget
-- React, Vue and Svelte bindings, a CSS fallback for browsers without WebGPU, and an MCP server so AI agents can use it
-
+**[Penumbra](https://github.com/tfishhy/Penumbra)** · [Live demo](https://tfishhy.github.io/Penumbra/)\
+Real-time WebGPU lighting and soft shadows for any web page, from one HTML attribute. 500 lit elements in 1.6 ms per frame, 665+ automated tests, and an MCP server for AI agents.\
 `TypeScript` `WebGPU` `WGSL` `React` `Playwright` `MCP`
 
-### 📈 [Undervalued](https://github.com/tfishhy/Undervalued) · [Live site](https://undervalued.vercel.app)
-A stock discovery app that finds trending and overlooked tickers every day from Reddit and market data.
-- Cron-scheduled ETL pipeline over 600+ Reddit posts from 6 subreddits and Yahoo Finance data
-- **5-stage Claude pipeline** (Haiku, Sonnet) that narrows 239 tickers to 8 daily picks, with RAG over live news
-- 16-endpoint REST API and an eval harness that backtests 5 portfolio strategies
-
+**[Undervalued](https://github.com/tfishhy/Undervalued)** · [Live site](https://undervalued.vercel.app)\
+Finds trending and overlooked stocks every day from Reddit and market data, then picks 8 with a 5-stage Claude pipeline.\
 `React` `Node.js` `Express` `SQLite` `Claude API`
-
-### 🏠 [RoomCraft 3D](https://github.com/LMRW5/Roomcraft)
-🥈 **2nd place** at the Grok Bot Hackathon Toronto. Turns a room photo into an interactive WebGL 3D scene using multimodal LLM computer vision.
-
-`Next.js` `TypeScript` `Three.js` `Gemini API` `ElevenLabs`
 
 ---
 
