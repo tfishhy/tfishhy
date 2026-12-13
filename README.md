@@ -17,13 +17,13 @@ i love building stuff & music! :D
 
 ## Featured Projects
 
-### 💡 [Penumbra](https://github.com/tfishhy/Penumbra) · [Live demo](https://tfishhy.github.io/Penumbra/)
+### [Penumbra](https://github.com/tfishhy/Penumbra) · [Live demo](https://tfishhy.github.io/Penumbra/)
 An open-source library that adds real-time lighting and soft shadows to any web page with one HTML attribute.
 - Renders 500 lit elements in **1.6 ms** of GPU time per frame with WGSL shaders and tile-based culling
 - **665+ automated tests**, including 265 Playwright pixel-comparison tests, with a CI-enforced bundle budget
 - React, Vue and Svelte bindings, a CSS fallback for browsers without WebGPU, and an MCP server so AI agents can use it
 
-### 📈 [Undervalued](https://github.com/tfishhy/Undervalued) · [Live site](https://undervalued.vercel.app)
+### [Undervalued](https://github.com/tfishhy/Undervalued) · [Live site](https://undervalued.vercel.app)
 A stock discovery app that finds trending and overlooked tickers every day from Reddit and market data.
 - Cron-scheduled ETL pipeline over 600+ Reddit posts from 6 subreddits and Yahoo Finance data
 - **5-stage Claude pipeline** (Haiku, Sonnet) that narrows 239 tickers to 8 daily picks, with RAG over live news
