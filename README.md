@@ -6,7 +6,8 @@
 
 **Software Engineer Intern at the Government of Ontario** and **Cybersecurity student at York University** in Toronto.
 
-I build full-stack and AI products: React/TypeScript frontends, Node.js, .NET and FastAPI backends, LLM pipelines, and computer vision. At work I ship features for Ontario's first AI-powered ID renewal service, which brings photo and signature renewal online for 10M+ Ontarians.
+I build full-stack and AI products. 
+At work I ship features for Ontario's first AI-powered ID renewal service, which brings photo and signature renewal online for 10M+ Ontarians.
 
 i love building stuff & music! :D
 
