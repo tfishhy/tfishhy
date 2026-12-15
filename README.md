@@ -1,15 +1,27 @@
-# HELLO! i'm lucas
+<h1 align="center">Hi, I'm Lucas 👋</h1>
 
-**Software Engineer Intern at the Government of Ontario** and **Cybersecurity student at York University** in Toronto.
+<p align="center">
+  Software Engineer Intern @ <b>Government of Ontario</b> · Cybersecurity student @ <b>York University</b> · Toronto 🇨🇦
+</p>
 
-recently been working on:
+<p align="center">
+  <a href="https://YOUR-PORTFOLIO-URL">Portfolio</a> ·
+  <a href="https://linkedin.com/in/lucasbigas4/">LinkedIn</a> ·
+  <a href="mailto:lucasbigas24@gmail.com">Email</a>
+</p>
 
-[Penumbra](https://github.com/tfishhy/Penumbra) · [Live demo](https://tfishhy.github.io/Penumbra/)
-An open-source library that adds real-time lighting and soft shadows to any web page with one HTML attribute.
+---
 
-[Undervalued](https://github.com/tfishhy/Undervalued) · [Live site](https://undervalued.vercel.app)
-A stock discovery app that finds trending and overlooked tickers every day from Reddit and market data.
+### 🔨 Recent projects
 
-[portfolio](https://linkedin.com/in/lucasbigas4/)
-[LinkedIn](https://linkedin.com/in/lucasbigas4/)
-[Email](mailto:lucasbigas24@gmail.com)
+| Project | What it does | Links |
+|---|---|---|
+| **[Penumbra](https://github.com/tfishhy/Penumbra)** | Open-source library that adds real-time lighting and soft shadows to any web page with one HTML attribute. | [Repo](https://github.com/tfishhy/Penumbra) · [Live demo](https://tfishhy.github.io/Penumbra/) |
+| **[Undervalued](https://github.com/tfishhy/Undervalued)** | Stock discovery app that surfaces trending and overlooked tickers every day from Reddit and market data. | [Repo](https://github.com/tfishhy/Undervalued) · [Live site](https://undervalued.vercel.app) |
+
+---
+
+<p align="center">
+  <a href="https://github.com/tfishhy/Penumbra"><img src="https://github-readme-stats.vercel.app/api/pin/?username=tfishhy&repo=Penumbra&hide_border=true" /></a>
+  <a href="https://github.com/tfishhy/Undervalued"><img src="https://github-readme-stats.vercel.app/api/pin/?username=tfishhy&repo=Undervalued&hide_border=true" /></a>
+</p>
