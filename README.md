@@ -2,9 +2,7 @@
 
 **Software Engineer Intern at the Government of Ontario** and **Cybersecurity student at York University** in Toronto.
 
-i love building and going to concerts
-
-recently been working on
+recently been working on:
 
 [Penumbra](https://github.com/tfishhy/Penumbra) · [Live demo](https://tfishhy.github.io/Penumbra/)
 An open-source library that adds real-time lighting and soft shadows to any web page with one HTML attribute.
