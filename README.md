@@ -1,6 +1,6 @@
 ### i write software for the government of ontario, study cybersecurity at york, and build in the extra time i have
 
-<a href="https://lucasbigas-mountain.vercel.app"><img src="assets/fitz-roy.gif" alt="Flying around Monte Fitz Roy, a real-time 3D reconstruction" width="720"></a>
+<p align="center"><a href="https://lucasbigas-mountain.vercel.app"><img src="assets/fitz-roy.gif" alt="Flying around Monte Fitz Roy, a real-time 3D reconstruction" width="720"></a></p>
 
 **lately:**
 
