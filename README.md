@@ -7,4 +7,4 @@
 - [penumbra](https://github.com/tfishhy/Penumbra): real-time lighting + soft shadows for any page, with one html attribute · [demo](https://tfishhy.github.io/Penumbra/)
 - [undervalued](https://github.com/tfishhy/Undervalued): finds trending and overlooked stocks daily from reddit + market data · [live](https://undervalued.vercel.app)
 
-**elsewhere:** [linkedin](https://linkedin.com/in/lucasbigas4/) · [email](mailto:lucasbigas24@gmail.com) · [portfolio](https://YOUR-PORTFOLIO-URL)
+**elsewhere:** [linkedin](https://linkedin.com/in/lucasbigas4/) · [email](mailto:lucasbigas24@gmail.com) · [portfolio](https://lucasbigas.com)
