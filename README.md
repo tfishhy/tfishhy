@@ -1,5 +1,7 @@
 ### i write software for the government of ontario, study cybersecurity at york, and build in the extra time i have
 
+<a href="https://lucasbigas-mountain.vercel.app"><img src="assets/fitz-roy.gif" alt="Flying around Monte Fitz Roy, a real-time 3D reconstruction" width="720"></a>
+
 **lately:**
 
 - [penumbra](https://github.com/tfishhy/Penumbra): real-time lighting + soft shadows for any page, with one html attribute · [demo](https://tfishhy.github.io/Penumbra/)
